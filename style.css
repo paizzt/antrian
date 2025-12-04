@@ -1,0 +1,9 @@
+body { font-family: sans-serif; text-align: center; padding: 50px; background: #eee; }
+.container { max-width: 400px; margin: auto; }
+.card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 20px; }
+.nomor-besar { font-size: 60px; font-weight: bold; color: #2c3e50; margin: 20px 0; }
+button { padding: 15px 30px; font-size: 18px; border: none; border-radius: 5px; cursor: pointer; color: white; width: 100%; }
+.btn-ambil { background-color: #27ae60; } /* Hijau */
+.btn-ambil:hover { background-color: #219150; }
+.btn-panggil { background-color: #2980b9; } /* Biru */
+.btn-panggil:hover { background-color: #2471a3; }
